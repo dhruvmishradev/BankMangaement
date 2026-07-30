@@ -27,4 +27,5 @@ yarn-error.log*
 # Database files
 data.json
 *.db
+!bank-app/data.json
 

@@ -13,7 +13,7 @@ import datetime
 from pathlib import Path
 
 class Bank:
-    database = 'data.json'
+    database = 'bank-app/data.json' if Path('bank-app/data.json').exists() else 'data.json'
     data = []
 
     # --- DATABASE SYNCHRONIZATION ---

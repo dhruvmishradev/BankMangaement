@@ -1,0 +1,141 @@
+[
+    {
+        "Name": "Dhruv",
+        "Age": 21,
+        "Email": "dhruv@gmail.com",
+        "Pin": 1234,
+        "Account Number": "q3d!21i",
+        "Balance": 9900,
+        "SavedMethods": {},
+        "Transactions": []
+    },
+    {
+        "Name": "m.luffy",
+        "Age": 21,
+        "Email": "mluffy@gmail.com",
+        "Pin": 9999,
+        "Account Number": "J285$AQ",
+        "Balance": 3900,
+        "SavedMethods": {
+            "Card": {
+                "Number": "2343324324324324432",
+                "CVV": "123"
+            },
+            "UPI": "2123456789@ybl"
+        },
+        "Transactions": [
+            {
+                "Type": "Bill Payment",
+                "Amount": 100.0,
+                "Channel": "Linked HDFC Debit Card",
+                "Detail": "To HDFC Credit Card Bill Payment",
+                "Timestamp": "2026-07-11 16:27:12"
+            },
+            {
+                "Type": "Withdrawal",
+                "Amount": 1.0,
+                "Channel": "Internal ATM",
+                "Detail": "Cash withdrawal request",
+                "Timestamp": "2026-07-11 17:00:21"
+            },
+            {
+                "Type": "Deposit",
+                "Amount": 1000.0,
+                "Channel": "UPI",
+                "Detail": "2123456789@ybl",
+                "Timestamp": "2026-07-11 17:06:45"
+            },
+            {
+                "Type": "Withdrawal",
+                "Amount": 1.0,
+                "Channel": "Internal ATM",
+                "Detail": "Cash withdrawal request",
+                "Timestamp": "2026-07-11 17:07:39"
+            },
+            {
+                "Type": "Deposit",
+                "Amount": 1000.0,
+                "Channel": "UPI",
+                "Detail": "1234567890123456@ybl",
+                "Timestamp": "2026-07-11 17:08:12"
+            },
+            {
+                "Type": "Deposit",
+                "Amount": 1000.0,
+                "Channel": "UPI",
+                "Detail": "2123456789@ybl",
+                "Timestamp": "2026-07-11 17:17:53"
+            },
+            {
+                "Type": "Deposit",
+                "Amount": 1000.0,
+                "Channel": "UPI",
+                "Detail": "2123456789@ybl",
+                "Timestamp": "2026-07-11 17:21:05"
+            },
+            {
+                "Type": "Withdrawal",
+                "Amount": 1.0,
+                "Channel": "Internal ATM",
+                "Detail": "Cash withdrawal request",
+                "Timestamp": "2026-07-11 17:21:32"
+            },
+            {
+                "Type": "Bill Payment",
+                "Amount": 2.0,
+                "Channel": "Linked HDFC Debit Card",
+                "Detail": "To HDFC Credit Card Bill Payment",
+                "Timestamp": "2026-07-11 17:22:35"
+            },
+            {
+                "Type": "Bill Payment",
+                "Amount": 10.0,
+                "Channel": "Linked HDFC Debit Card",
+                "Detail": "To HDFC Credit Card Bill Payment",
+                "Timestamp": "2026-07-11 17:23:18"
+            },
+            {
+                "Type": "Bill Payment",
+                "Amount": 12.0,
+                "Channel": "Linked HDFC Debit Card",
+                "Detail": "To HDFC Credit Card Bill Payment",
+                "Timestamp": "2026-07-11 17:28:29"
+            },
+            {
+                "Type": "Bill Payment",
+                "Amount": 100.0,
+                "Channel": "Linked HDFC Debit Card",
+                "Detail": "To HDFC Credit Card Bill Payment",
+                "Timestamp": "2026-07-11 17:29:34"
+            },
+            {
+                "Type": "Bill Payment",
+                "Amount": 73.0,
+                "Channel": "Linked HDFC Debit Card",
+                "Detail": "To HDFC Credit Card Bill Payment",
+                "Timestamp": "2026-07-11 17:31:29"
+            },
+            {
+                "Type": "Bill Payment",
+                "Amount": 100.0,
+                "Channel": "Linked HDFC Debit Card",
+                "Detail": "To HDFC Credit Card Bill Payment",
+                "Timestamp": "2026-07-11 17:32:12"
+            },
+            {
+                "Type": "Bill Payment",
+                "Amount": 100.0,
+                "Channel": "Linked HDFC Debit Card",
+                "Detail": "To HDFC Credit Card Bill Payment",
+                "Timestamp": "2026-07-11 17:52:46"
+            },
+            {
+                "Type": "Bill Payment",
+                "Amount": 100.0,
+                "Channel": "Linked HDFC Debit Card",
+                "Detail": "To HDFC Credit Card Bill Payment",
+                "Timestamp": "2026-07-11 17:57:18"
+            }
+        ]
+    }
+]
